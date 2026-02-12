@@ -131,7 +131,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ryandaaa/siakad.git
+git clone https://github.com/galang72/siakad-skripsi.git
 cd siakad
 
 # 2. Install PHP dependencies
