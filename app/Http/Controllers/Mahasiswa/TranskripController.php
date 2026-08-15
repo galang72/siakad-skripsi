@@ -18,9 +18,9 @@ class TranskripController extends Controller
     public function index()
     {
         $mahasiswa = Auth::user()->mahasiswa;
-        
-        if (!$mahasiswa) {
-            abort(403, 'Unauthorized');
+
+        if ($mahasiswa) {
+            $mahasiswa->load('prodi.fakultas');
         }
 
         $transcript = $this->calculationService->getTranscript($mahasiswa);

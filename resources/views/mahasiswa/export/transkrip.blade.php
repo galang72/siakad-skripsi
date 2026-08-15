@@ -44,9 +44,9 @@
     <button class="print-btn" onclick="window.print()">🖨️ Cetak / PDF</button>
 
     <div class="header">
-        <h1>UNIVERSITAS SIAKAD</h1>
+        <h1>UNIVERSITAS FUFUFAFA</h1>
         <h2>{{ $mahasiswa->prodi->fakultas->nama_fakultas ?? 'FAKULTAS' }}</h2>
-        <p>Jl. Pendidikan No. 123, Kota Akademik | Telp: (021) 1234567</p>
+        <p>Jl. Pendidikan No. 123, Kota Konoha | Telp: (021) 1234567</p>
     </div>
 
     <div class="title">Transkrip Akademik</div>
@@ -58,7 +58,7 @@
             <td><strong>{{ $mahasiswa->user->name }}</strong></td>
             <td class="label">Program Studi</td>
             <td class="separator">:</td>
-            <td>{{ $mahasiswa->prodi->nama_prodi ?? '-' }}</td>
+            <td>{{ $mahasiswa->prodi->nama ?? '-' }}</td>
         </tr>
         <tr>
             <td class="label">NIM</td>
@@ -66,7 +66,7 @@
             <td><strong>{{ $mahasiswa->nim }}</strong></td>
             <td class="label">Fakultas</td>
             <td class="separator">:</td>
-            <td>{{ $mahasiswa->prodi->fakultas->nama_fakultas ?? '-' }}</td>
+            <td>{{ $mahasiswa->prodi->fakultas->nama ?? '-' }}</td>
         </tr>
         <tr>
             <td class="label">Tanggal Cetak</td>
